@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<component name="VideoListTask" extends="Task">
+
+    <interface>
+        <field id="path" type="string" />
+        <field id="deviceId" type="string" />
+        <field id="serverUrl" type="string" />
+        <field id="items" type="array" />
+        <field id="error" type="boolean" />
+    </interface>
+
+    <script
+        type="text/brightscript"
+        uri="pkg:/components/VideoListTask.brs" />
+
+</component>

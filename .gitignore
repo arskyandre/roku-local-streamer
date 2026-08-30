@@ -1,0 +1,10 @@
+# Roku Anime Server
+playback_progress.db
+playback_progress.db-shm
+playback_progress.db-wal
+__pycache__/
+*.pyc
+media/
+
+# Roku Browser App packages
+rokuBrowserApp/*.zip

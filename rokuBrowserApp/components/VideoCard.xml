@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<component name="VideoCard" extends="Group">
+    <interface>
+        <field id="itemContent" type="node" onChange="updateContent" />
+        <field id="focusPercent" type="float" onChange="updateFocus" />
+    </interface>
+
+    <script type="text/brightscript" uri="pkg:/components/VideoCard.brs" />
+
+    <children>
+        <Group id="cardContent" scaleRotateCenter="[129, 94]">
+            <Rectangle
+                id="cardShadow"
+                translation="[5, 7]"
+                width="258"
+                height="188"
+                color="0x00000099" />
+            <Rectangle
+                id="focusBorder"
+                width="258"
+                height="188"
+                color="0xFF4F8BFF"
+                opacity="0.0" />
+            <Rectangle
+                id="background"
+                translation="[3, 3]"
+                width="252"
+                height="182"
+                color="0x151B2AFF" />
+
+            <Poster
+                id="thumbnail"
+                translation="[3, 3]"
+                width="252"
+                height="140"
+                loadDisplayMode="scaleToFill"
+                visible="false" />
+
+            <Rectangle
+                id="progressScrim"
+                translation="[3, 113]"
+                width="252"
+                height="30"
+                color="0x080B14B8"
+                visible="false" />
+
+            <Group id="progressGroup" visible="false">
+                <Rectangle
+                    id="progressStatusBackground"
+                    translation="[13, 112]"
+                    width="118"
+                    height="23"
+                    color="0x0B0F1DD9" />
+                <Label
+                    id="progressStatus"
+                    translation="[20, 112]"
+                    width="104"
+                    height="23"
+                    color="0xF5F6FAFF"
+                    horizAlign="left"
+                    vertAlign="center"
+                    font="font:SmallBoldSystemFont" />
+                <Rectangle
+                    id="progressTrack"
+                    translation="[3, 137]"
+                    width="252"
+                    height="6"
+                    color="0x343C50FF" />
+                <Rectangle
+                    id="progressFill"
+                    translation="[3, 137]"
+                    width="0"
+                    height="6"
+                    color="0xFF4F8BFF" />
+            </Group>
+
+            <Label
+                id="placeholder"
+                translation="[18, 42]"
+                width="222"
+                height="58"
+                color="0xB8C0D2FF"
+                horizAlign="center"
+                vertAlign="center"
+                font="font:MediumBoldSystemFont"
+                visible="false" />
+
+            <Rectangle
+                id="titleBackground"
+                translation="[3, 143]"
+                width="252"
+                height="42"
+                color="0x151B2AFF" />
+            <Rectangle
+                id="titleAccent"
+                translation="[3, 143]"
+                width="4"
+                height="42"
+                color="0x3A4359FF" />
+            <Label
+                id="title"
+                translation="[17, 143]"
+                width="224"
+                height="42"
+                color="0xDDE1EAFF"
+                horizAlign="left"
+                vertAlign="center"
+                font="font:SmallBoldSystemFont" />
+        </Group>
+
+        <Animation id="zoomInAnimation" duration="0.14" easeFunction="outQuad">
+            <Vector2DFieldInterpolator
+                key="[0.0, 1.0]"
+                keyValue="[[1.0, 1.0], [1.045, 1.045]]"
+                fieldToInterp="cardContent.scale" />
+        </Animation>
+        <Animation id="zoomOutAnimation" duration="0.12" easeFunction="inQuad">
+            <Vector2DFieldInterpolator
+                key="[0.0, 1.0]"
+                keyValue="[[1.045, 1.045], [1.0, 1.0]]"
+                fieldToInterp="cardContent.scale" />
+        </Animation>
+    </children>
+</component>

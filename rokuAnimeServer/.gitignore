@@ -1,0 +1,6 @@
+playback_progress.db
+playback_progress.db-shm
+playback_progress.db-wal
+__pycache__/
+*.pyc
+media/

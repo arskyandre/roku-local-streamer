@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<component name="ServerDiscoveryTask" extends="Task">
+    <interface>
+        <field id="serverUrl" type="string" alwaysNotify="true" />
+        <field id="serverName" type="string" />
+        <field id="message" type="string" alwaysNotify="true" />
+    </interface>
+
+    <script type="text/brightscript" uri="pkg:/components/ServerDiscoveryTask.brs" />
+</component>

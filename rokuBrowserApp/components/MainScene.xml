@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<component name="MainScene" extends="Scene">
+    <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
+
+    <children>
+        <Rectangle width="1280" height="720" color="0x080B14FF" />
+        <Rectangle width="1280" height="172" color="0x0D1220FF" />
+        <Rectangle translation="[0, 170]" width="1280" height="2" color="0x20273AFF" />
+        <Rectangle translation="[0, 170]" width="365" height="2" color="0xFF4F8BFF" />
+
+        <Rectangle translation="[72, 35]" width="6" height="31" color="0xFF4F8BFF" />
+        <Label
+            text="ANIME STREAM"
+            translation="[92, 32]"
+            width="270"
+            height="38"
+            color="0xF7F8FCFF"
+            font="font:MediumBoldSystemFont"
+            vertAlign="center" />
+
+        <Rectangle id="serverIndicator" translation="[72, 82]" width="9" height="9" color="0xF3B84BFF" />
+        <Label
+            id="statusLabel"
+            text="Conectando ao servidor..."
+            translation="[92, 71]"
+            width="720"
+            height="32"
+            color="0x97A1B8FF"
+            font="font:SmallSystemFont"
+            vertAlign="center" />
+
+        <Label
+            id="titleLabel"
+            text="Biblioteca"
+            translation="[72, 111]"
+            width="930"
+            height="48"
+            color="0xF7F8FCFF"
+            font="font:LargeBoldSystemFont"
+            vertAlign="center" />
+
+        <Button
+            id="refreshButton"
+            text="ATUALIZAR"
+            translation="[968, 106]"
+            minWidth="240"
+            maxWidth="240"
+            height="48"
+            showFocusFootprint="false"
+            iconUri=""
+            focusedIconUri=""
+            focusFootprintBitmapUri=""
+            textColor="0xC8CEDCFF"
+            focusedTextColor="0xFFFFFFFF" />
+
+        <Label
+            text="NAVEGAR NA BIBLIOTECA"
+            translation="[76, 192]"
+            width="500"
+            height="28"
+            color="0x8D97AEFF"
+            font="font:SmallBoldSystemFont"
+            vertAlign="center" />
+        <Label
+            text="OK  abrir ou reproduzir"
+            translation="[850, 192]"
+            width="350"
+            height="28"
+            color="0x687289FF"
+            font="font:SmallSystemFont"
+            horizAlign="right"
+            vertAlign="center" />
+
+        <MarkupGrid
+            id="videoGrid"
+            translation="[76, 232]"
+            itemComponentName="VideoCard"
+            itemSize="[258, 188]"
+            itemSpacing="[24, 22]"
+            numColumns="4"
+            numRows="2"
+            drawFocusFeedback="false" />
+
+        <Group id="libraryState" visible="true">
+            <Rectangle translation="[300, 318]" width="680" height="126" color="0x101625FF" />
+            <Rectangle id="libraryStateAccent" translation="[300, 318]" width="5" height="126" color="0xFF4F8BFF" />
+            <Label
+                id="libraryMessage"
+                translation="[332, 340]"
+                width="616"
+                height="82"
+                text=""
+                visible="false"
+                color="0xE9ECF4FF"
+                font="font:MediumBoldSystemFont"
+                horizAlign="center"
+                vertAlign="center"
+                wrap="true" />
+        </Group>
+
+        <Rectangle translation="[0, 678]" width="1280" height="42" color="0x0D1220FF" />
+        <Rectangle translation="[76, 687]" width="58" height="20" color="0xFF4F8BFF" />
+        <Label
+            text="PLAY"
+            translation="[76, 683]"
+            width="58"
+            height="28"
+            color="0x080B14FF"
+            font="font:SmallBoldSystemFont"
+            horizAlign="center"
+            vertAlign="center" />
+        <Label
+            text="MARCAR COMO CONCLUÍDO"
+            translation="[144, 684]"
+            width="290"
+            height="28"
+            color="0x7F899FFF"
+            font="font:SmallSystemFont"
+            vertAlign="center" />
+        <Rectangle translation="[472, 687]" width="58" height="20" color="0x30384BFF" />
+        <Label
+            text="BACK"
+            translation="[472, 683]"
+            width="58"
+            height="28"
+            color="0xDDE1EAFF"
+            font="font:SmallBoldSystemFont"
+            horizAlign="center"
+            vertAlign="center" />
+        <Label
+            text="VOLTAR"
+            translation="[540, 684]"
+            width="120"
+            height="28"
+            color="0x7F899FFF"
+            font="font:SmallSystemFont"
+            vertAlign="center" />
+        <Rectangle translation="[690, 687]" width="92" height="20" color="0x30384BFF" />
+        <Label
+            text="REPLAY"
+            translation="[690, 683]"
+            width="92"
+            height="28"
+            color="0xDDE1EAFF"
+            font="font:SmallBoldSystemFont"
+            horizAlign="center"
+            vertAlign="center" />
+        <Label
+            text="RECARREGAR"
+            translation="[792, 684]"
+            width="170"
+            height="28"
+            color="0x7F899FFF"
+            font="font:SmallSystemFont"
+            vertAlign="center" />
+
+        <Video
+            id="videoPlayer"
+            width="1280"
+            height="720"
+            enableUI="true"
+            visible="false" />
+    </children>
+</component>

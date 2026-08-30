@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<component name="FolderProgressTask" extends="Task">
+    <interface>
+        <field id="deviceId" type="string" />
+        <field id="serverUrl" type="string" />
+        <field id="path" type="string" />
+        <field id="result" type="assocarray" />
+        <field id="error" type="boolean" />
+        <field id="responseCode" type="integer" />
+        <field id="finished" type="boolean" alwaysNotify="true" />
+    </interface>
+
+    <script type="text/brightscript" uri="pkg:/components/FolderProgressTask.brs" />
+</component>

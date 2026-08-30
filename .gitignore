@@ -5,6 +5,7 @@ playback_progress.db-wal
 __pycache__/
 *.pyc
 media/
+rokuAnimeServer/*.ico
 
 # Roku Browser App packages
 rokuBrowserApp/*.zip

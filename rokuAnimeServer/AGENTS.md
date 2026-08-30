@@ -2,7 +2,7 @@
 
 ## Project Structure & Module Organization
 
-`server.py` is the complete backend entry point. It owns UDP discovery, the threaded HTTP server, request routing, media-file resolution, JSON responses, MP4 streaming, and SQLite persistence. Media is served from `media/`; playback state is stored in `playback_progress.db` and should remain local. The adjacent Roku client is in `E:\rokuAnimeProject\rokuBrowserApp`: `MainScene.brs` controls navigation/playback, while `*Task.brs` files isolate discovery, library, and progress requests.
+`server.py` is the complete backend entry point. It owns UDP discovery, the threaded HTTP server, request routing, media-file resolution, JSON responses, MP4 streaming, and SQLite persistence. Media is served from `media/`; playback state is stored in `playback_progress.db` and should remain local. The adjacent Roku client is in `roku-local-streamer\rokuBrowserApp`: `MainScene.brs` controls navigation/playback, while `*Task.brs` files isolate discovery, library, and progress requests.
 
 ## Server Runtime & Request Flow
 

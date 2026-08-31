@@ -6,6 +6,10 @@ The project started from a simple personal problem: my desktop PC and TV are in 
 
 It grew into a complete client-server application with automatic server discovery, media browsing, HTTP streaming, thumbnails, and synchronized playback progress.
 
+<p align="center">
+  <img src="docs/images/roku-current-screen.jpg" alt="Roku client displaying the Kaiji Season 2 episode library">
+</p>
+
 ## Features
 
 - Automatic server discovery on the local network using UDP
@@ -157,6 +161,10 @@ The application is intended to be sideloaded onto a Roku device through Roku Dev
 The Android client provides access to the same local media server and API from an Android device.
 
 It shares the same basic server discovery, library browsing, streaming, and playback progress concepts used by the Roku application.
+
+<p align="center">
+  <img src="docs/images/android-client.png" alt="Android client displaying the Kaiji Season 2 episode library" width="360">
+</p>
 
 ## Project structure
 

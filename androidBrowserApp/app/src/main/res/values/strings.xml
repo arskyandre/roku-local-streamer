@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">AnimeStreamer</string>
+    <string name="skip_back_30_amount">30</string>
+    <string name="skip_back_30_description">Voltar 30 segundos</string>
+    <string name="skip_forward_30_amount">30</string>
+    <string name="skip_forward_30_description">Avançar 30 segundos</string>
 </resources>

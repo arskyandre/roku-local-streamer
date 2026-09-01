@@ -4,6 +4,7 @@ import android.app.Activity
 import android.content.Context
 import android.content.Intent
 import android.os.Bundle
+import android.view.LayoutInflater
 import androidx.activity.ComponentActivity
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.compose.setContent
@@ -413,9 +414,14 @@ private fun PlayerScreen(
     ) {
         AndroidView(
             factory = { context ->
-                PlayerView(context).apply {
+                (LayoutInflater.from(context)
+                    .inflate(R.layout.view_player, null, false) as PlayerView).apply {
                     this.player = player
                     useController = true
+                    findViewById<android.view.View>(R.id.exo_skip_back_30)
+                        .setOnClickListener { seekBackThirtySeconds(player) }
+                    findViewById<android.view.View>(R.id.exo_skip_forward_30)
+                        .setOnClickListener { seekForwardThirtySeconds(player) }
                 }
             },
             update = { it.player = player },
@@ -441,4 +447,16 @@ private fun PlayerScreen(
             }
         }
     }
+}
+
+private fun seekBackThirtySeconds(player: Player) {
+    val targetPosition = (player.currentPosition - 30_000L).coerceAtLeast(0L)
+    player.seekTo(player.currentMediaItemIndex, targetPosition)
+}
+
+private fun seekForwardThirtySeconds(player: Player) {
+    val requestedPosition = player.currentPosition + 30_000L
+    val duration = player.duration
+    val targetPosition = if (duration > 0) minOf(requestedPosition, duration) else requestedPosition
+    player.seekTo(player.currentMediaItemIndex, targetPosition)
 }

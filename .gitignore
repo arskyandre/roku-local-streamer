@@ -4,7 +4,8 @@ playback_progress.db-shm
 playback_progress.db-wal
 __pycache__/
 *.pyc
-media/
+NaoBurnedVideo/
+rokuAnimeServer/media/
 rokuAnimeServer/*.ico
 
 # Roku Browser App packages
